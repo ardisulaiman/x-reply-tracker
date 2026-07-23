@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "X Reply Tracker",
+  "version": "1.0.0",
+  "description": "Menghitung reply X dari browser dan mengirim progres ke Telegram.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.telegram.org/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "X Reply Tracker"
+  }
+}

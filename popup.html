@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>X Reply Tracker</title>
+  <style>
+    *{box-sizing:border-box} body{width:330px;margin:0;padding:16px;font-family:Arial,sans-serif;background:#0f0f0f;color:#fff}
+    h1{font-size:18px;margin:0 0 4px}.muted{color:#aaa;font-size:12px}.count{font-size:38px;font-weight:700;margin:16px 0 6px}
+    .bar{height:10px;background:#333;border-radius:99px;overflow:hidden}.fill{height:100%;background:#fff;width:0}
+    label{display:block;font-size:12px;color:#bbb;margin:12px 0 5px}input{width:100%;padding:9px;border:1px solid #444;border-radius:8px;background:#191919;color:#fff}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.buttons{display:grid;gap:8px;margin-top:14px}
+    button{padding:10px;border:0;border-radius:8px;cursor:pointer;font-weight:700}.primary{background:#fff;color:#000}.secondary{background:#272727;color:#fff}
+    #status{min-height:18px;margin-top:10px;font-size:12px}.ok{color:#8fffaa}.err{color:#ff9a9a}
+  </style>
+</head>
+<body>
+  <h1>X Reply Tracker</h1>
+  <div class="muted">Otomatis hitung reply dari X di browser ini.</div>
+
+  <div id="count" class="count">0/60</div>
+  <div class="bar"><div id="fill" class="fill"></div></div>
+  <div id="summary" class="muted" style="margin-top:7px">Memuat...</div>
+
+  <div class="row">
+    <div><label>Username X</label><input id="username" placeholder="fatih"></div>
+    <div><label>Target reply</label><input id="target" type="number" min="1" value="60"></div>
+  </div>
+
+  <label>Token bot Telegram</label>
+  <input id="botToken" type="password" placeholder="123456:ABC...">
+
+  <label>Chat ID Telegram</label>
+  <input id="chatId" placeholder="123456789">
+
+  <label>Kirim notif tiap berapa reply?</label>
+  <input id="notifyEvery" type="number" min="1" value="1">
+
+  <div class="buttons">
+    <button id="save" class="primary">Simpan</button>
+    <button id="test" class="secondary">Tes Telegram</button>
+    <button id="reset" class="secondary">Reset hitungan hari ini</button>
+  </div>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
