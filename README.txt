@@ -1,36 +1,36 @@
-X REPLY TRACKER — CARA PASANG
+X REPLY TRACKER
 
-1. Extract ZIP ini.
-2. Buka Chrome.
-3. Ketik: chrome://extensions
-4. Nyalakan Developer mode.
-5. Klik Load unpacked.
-6. Pilih folder x-reply-tracker.
-7. Pin extension.
-8. Klik ikon extension.
-9. Isi username, token bot, Chat ID, dan target.
-10. Klik Simpan lalu Tes Telegram.
+INSTALLATION
+1. Download or extract this repository.
+2. Open Chrome.
+3. Go to chrome://extensions.
+4. Enable Developer mode.
+5. Select Load unpacked.
+6. Choose the x-reply-tracker folder.
+7. Pin the extension.
+8. Open the extension popup.
+9. Enter your X username, daily target, Telegram bot token, and chat ID.
+10. Save the settings and test the Telegram connection.
 
-CARA DAPAT TOKEN:
-- Telegram > cari @BotFather
-- ketik /newbot
-- salin token
+TELEGRAM BOT TOKEN
+1. Open @BotFather in Telegram.
+2. Send /newbot.
+3. Follow the prompts and copy the generated token.
 
-CARA DAPAT CHAT ID:
-- Buka bot buatanmu lalu tekan Start dan kirim "halo"
-- Di browser buka:
-  https://api.telegram.org/botTOKEN_KAMU/getUpdates
-- Cari bagian "chat":{"id":ANGKA}
-- ANGKA itu Chat ID
+TELEGRAM CHAT ID
+1. Start a conversation with your bot and send a message.
+2. Open https://api.telegram.org/botYOUR_TOKEN/getUpdates.
+3. Find the numeric value under chat.id.
 
-CARA PAKAI:
-- Buka x.com lewat Chrome yang dipasangi extension.
-- Reply seperti biasa.
-- Setelah reply berhasil terkirim, hitungan naik otomatis.
-- Reply dari HP atau browser lain tidak ikut dihitung.
+USAGE
+- Open x.com in the Chrome profile where the extension is installed.
+- Post replies normally.
+- Successful replies detected by the extension increase today's count.
+- Replies posted from another device or browser are not counted.
 
-CATATAN:
-- Ini gratis dan tidak memakai X API.
-- Karena membaca tampilan halaman X, kalau X mengubah struktur tombol/notifikasi,
-  extension mungkin perlu diperbarui.
-- Jangan bagikan token bot.
+NOTES
+- The extension does not use the X API.
+- X interface changes may require an extension update.
+- Never share or commit your Telegram bot token.
+- See README.md for complete documentation.
+
